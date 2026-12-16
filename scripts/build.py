@@ -148,7 +148,7 @@ def icon(slug, x, y, s, c, prefix):
     inner = re.sub(r'\bid="', f'id="{prefix}', inner)
     inner = inner.replace("url(#", f"url(#{prefix}").replace('href="#', f'href="#{prefix}')
     fill = ""
-    if slug in ("github", "linux", "unity", "mariadb", "instagram"):
+    if slug in ("github", "linux", "unity", "mariadb", "instagram", "rust"):
         inner = re.sub(r'fill="(?!none)[^"]*"', "", inner)
         inner = re.sub(r'style="[^"]*"', "", inner)
         fill = f' fill="{c["accent"] if slug == "instagram" else c["text"]}"'
