@@ -1,0 +1,32 @@
+{
+  "login": "XFGQ",
+  "name": ["FURKAN", "DUMAN"],
+  "tagline": "I build games, UAV software and web systems",
+  "location": "Software engineering student, Earth",
+  "about": [
+    ["0313395", "Smart Flame Detector, Raspberry Pi 5 with MQTT", "Dec 2026"],
+    ["6913119", "GroundControl, a Qt 6 ground station for UAVs", "Nov 2026"],
+    ["0f13bc1", "Hesaplik, a debt ledger that runs on Telegram", "Sep 2026"],
+    ["4de816c", "Spider Solitaire, live on spider.rinnesoft.com", "Jun 2026"],
+    ["75b6045", "Aktour, a management system for a tour company", "Jun 2026"],
+    ["9116922", "AI scheduler for hybrid P-core and E-core CPUs", "Dec 2025"]
+  ],
+  "stack": [
+    ["csharp", "C#"], ["java", "Java"], ["cplusplus", "C++"], ["python", "Python"],
+    ["typescript", "TypeScript"], ["dart", "Dart"], ["unity", "Unity"], ["spring", "Spring"],
+    ["react", "React"], ["flutter", "Flutter"], ["qt", "Qt"], ["docker", "Docker"],
+    ["mariadb", "MariaDB"], ["linux", "Linux"], ["raspberrypi", "Raspberry Pi"], ["git", "Git"]
+  ],
+  "projects": [
+    {"slug": "zorbo", "name": "Zorbo", "kind": "Steam", "text": ["Top-down survival roguelike with 35 weapons", "and 20 enemy types. Demo on Steam."], "tags": ["Unity", "C#"]},
+    {"slug": "groundcontrol", "name": "GroundControl", "kind": "Team", "text": ["Ground control station for UAVs, built with", "the ORAO Aviation team at IUS."], "tags": ["C++", "Qt 6", "MAVLink"]},
+    {"slug": "hesaplik", "name": "hesaplik", "kind": "Public", "text": ["Debt ledger for shops. Reads normal sentences", "and voice messages from Telegram."], "tags": ["Python", "FastAPI", "React"]},
+    {"slug": "aktour", "name": "Aktour-Management", "kind": "Public", "text": ["Full-stack desktop system for a Balkan tour", "company, with API and installers."], "tags": ["Java", "Spring Boot", "JavaFX"]},
+    {"slug": "flame", "name": "Flame-Detector", "kind": "Public", "text": ["Servo-scanning flame sensor with an alarm", "and a live Node-RED dashboard."], "tags": ["Python", "MQTT", "Pi 5"]},
+    {"slug": "spider", "name": "Spider-Solitaire", "kind": "Public", "text": ["Animated web card game with undo, hints,", "statistics and three themes."], "tags": ["TypeScript", "React", "Vite"]}
+  ],
+  "links": [
+    ["website", "Website", ""], ["github", "GitHub", "github"], ["linkedin", "LinkedIn", "linkedin"],
+    ["instagram", "Instagram", "instagram"], ["email", "Email", ""]
+  ]
+}
