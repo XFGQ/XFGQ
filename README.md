@@ -2,7 +2,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/XFGQ/XFGQ/output/about-dark.svg"><img src="https://raw.githubusercontent.com/XFGQ/XFGQ/output/about-light.svg" width="100%" alt="About: recent work as a git log"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/XFGQ/XFGQ/output/stack-dark.svg"><img src="https://raw.githubusercontent.com/XFGQ/XFGQ/output/stack-light.svg" width="100%" alt="Stack: C#, Java, C++, Python, TypeScript, Dart, Unity, Spring, React, Flutter, Qt, Docker, MariaDB, Linux, Raspberry Pi, Git"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/XFGQ/XFGQ/output/stack-dark.svg"><img src="https://raw.githubusercontent.com/XFGQ/XFGQ/output/stack-light.svg" width="100%" alt="Stack: C#, Java, C++, Python, Rust, TypeScript, Dart, Unity, Spring, React, Qt, MAVLink, Docker, MariaDB, Linux, Git"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/XFGQ/XFGQ/output/stats-dark.svg"><img src="https://raw.githubusercontent.com/XFGQ/XFGQ/output/stats-light.svg" width="100%" alt="GitHub stats and languages"></picture>
 

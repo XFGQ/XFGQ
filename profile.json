@@ -13,9 +13,9 @@
   ],
   "stack": [
     ["csharp", "C#"], ["java", "Java"], ["cplusplus", "C++"], ["python", "Python"],
-    ["typescript", "TypeScript"], ["dart", "Dart"], ["unity", "Unity"], ["spring", "Spring"],
-    ["react", "React"], ["flutter", "Flutter"], ["qt", "Qt"], ["docker", "Docker"],
-    ["mariadb", "MariaDB"], ["linux", "Linux"], ["raspberrypi", "Raspberry Pi"], ["git", "Git"]
+    ["rust", "Rust"], ["typescript", "TypeScript"], ["dart", "Dart"], ["unity", "Unity"], ["spring", "Spring"],
+    ["react", "React"], ["qt", "Qt"], ["mavlink", "MAVLink"], ["docker", "Docker"],
+    ["mariadb", "MariaDB"], ["linux", "Linux"], ["git", "Git"]
   ],
   "projects": [
     {"slug": "zorbo", "name": "Zorbo", "kind": "Steam", "text": ["Top-down survival roguelike with 35 weapons", "and 20 enemy types. Demo on Steam."], "tags": ["Unity", "C#"]},
